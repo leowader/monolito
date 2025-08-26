@@ -1,7 +1,9 @@
-import type { NextConfig } from "next";
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  images: {
+    domains: ["m.media-amazon.com","carulla.vtexassets.com","lagobo.vteximg.com.br", "whitmanstore.com.co","www.losdistribuidores.com","www.sportline.com.co","www.solbyte.com"],
 
-const nextConfig: NextConfig = {
-  /* config options here */
+  },
 };
 
-export default nextConfig;
+module.exports = nextConfig;
